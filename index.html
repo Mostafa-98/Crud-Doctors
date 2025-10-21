@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors List</title>
+    <link rel="stylesheet" href="./Css/all.min.css">
+    <link rel="stylesheet" href="./Css/bootstrap.min.css">
+    <link rel="stylesheet" href="./Css/style.css">
+</head>
+
+<body>
+
+    <div class="w-50 mx-auto my-5">
+        <label for="name">Doctor Name</label>
+        <input class="form-control mb-3" type="text" id="name" required>
+        <div id="alertName" class="alert alert-danger d-none" role="alert">
+            Must Start With Capital Letter And Minimum 3 letters and Maximum 30 letters
+        </div>
+        
+        <label for="price">Phone</label>
+        <input class="form-control mb-3" type="tel" id="price" required>
+        <div id="alertPrice" class="alert alert-danger d-none" role="alert">
+            Please enter a valid phone number
+        </div>
+
+        <label for="category">Speciality</label>
+        <input class="form-control mb-3" type="text" id="category" required>
+        <div id="alertCategory" class="alert alert-danger d-none" role="alert">
+            Please Insert Speciality
+        </div>
+
+        <label for="img">Doctor Image</label>
+        <input class="form-control mb-3" type="file" id="img" required>
+
+        <label for="desc">Area</label>
+        <textarea class="form-control mb-5" id="desc" required></textarea>
+        <div id="alertDesc" class="alert alert-danger d-none" role="alert">
+            Please Write Area
+        </div>
+
+        <button id="addBtn" class="btn btn-outline-dark p-3 w-100 d-block" onclick="getValues()">Add Doctor</button>
+
+        <button id="updateBtn" class="btn btn-outline-warning p-3 w-100 d-none" onclick="preUpdate()">Update Doctor</button>
+    </div>
+
+    <div class="w-50 mx-auto my-5">
+        <input oninput="searchByName(this.value)" class="form-control p-3" type="text" placeholder="Search By Name .........">
+    </div>
+
+    <div class="w-75 mx-auto mt-5">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Image</th>
+                    <th>Doctor Name</th>
+                    <th>Phone</th>
+                    <th>Speciality</th>
+                    <th>Area</th>
+                    <th>Delete</th>
+                    <th>Update</th>
+                </tr>
+            </thead>
+            <tbody id="demo"></tbody>
+        </table>
+    </div>
+
+    <script src="./Js/bootstrap.bundle.min.js"></script>
+    <script src="./Js/main.js"></script>
+</body>
+
+</html>
